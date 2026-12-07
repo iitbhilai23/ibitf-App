@@ -538,12 +538,12 @@ export const siteContent = {
       {
         name: "Mr. Subhash Pandey",
         designation: "Legal Advisor, IBITF",
-        image: require("../assets/TeamImg/subhashpandey.jpeg"),
+        image: require("../assets/TeamImg/92600010.png"),
       },
       {
         name: "Mr. Avijit Mahato",
         designation: "Chief Technology Officer, (IBITF)",
-        //image: require("../assets/TeamImg/cto.png"),
+        image: require("../assets/TeamImg/cto.jpeg"),
       },
       {
         name: "Mrs. Pratibha Dongre",
@@ -851,7 +851,7 @@ export const siteContent = {
       mainHeading: "Call for Proposal (CFP-2026) for Innovation and Startup Support under IBITF Schemes",
       description:
         "The IIT Bhilai Innovation and Technology Foundation (IBITF) invites proposals from startups, entrepreneurs, technology innovators and industry, working on innovative and technology-driven solutions in the areas of FinTech, AgriTech, HealthTech, and other emerging technologies aligned with IBITF’s mandate. Through this Call for Proposals, IBITF aims to identify and support high-potential startups and innovative solutions that have the potential to address real-world challenges, strengthen existing technologies, and achieve product development, deployment, and commercialization. Selected proposals will be provided appropriate support through funding assistance, technical and domain mentorship, industry connect, incubation support, and opportunities for market and ecosystem linkages, subject to the applicable scheme provisions and availability of funds. IBITF particularly encourages startups and innovators with market-ready or near-market technologies, scalable business models, strong technical capabilities, and potential for meaningful social and economic impact to participate in the Call. Selected startups may be provided access to office space at IT Park, Durg, subject to availability and applicable terms, to facilitate engagement with IBITF and access to mentorship, networking, industry interaction, and the wider innovation ecosystem. and providing opportunities for collaboration, mentorship, networking, industry interaction, and access to the wider innovation ecosystem. The Call aims to build a strong pipeline of innovative startups and technology solutions and facilitate their journey from innovation to product development, deployment, and commercialization.",
-//      lastDate: "The project proposal submission deadline to 31st October 2026.",
+      lastDate: "The project proposal deadline has been extended to 15th December 2026.",
       buttons: [
         {
           text: "Detailed Call for Proposal",
@@ -869,7 +869,7 @@ export const siteContent = {
       mainHeading: "Call for Proposal Under Tribal Area Sub Plan (CFP-TSP) Scheme",
       description:
         " The IIT Bhilai Innovation and Technology Foundation (IBITF) invites proposals under the Tribal Area Sub-Plan (TSP) scheme, designed to nurture tribal-centric/tribal-led innovation, entrepreneurship, and technology commercialization. The CFP is designed to support the rapid productization, deployment, and commercialization of technology-driven solutions, beneficial for the ST community at large, under the core thematic areas of IBITF, including Fintech applications, Agritech, HealthTech, Transport, Energy, and others. The scheme encourages collaboration among startups, industry, and academia, while providing financial assistance, expert mentorship, and access to a national network of stakeholders.",
-//      lastDate: "The project proposal submission deadline to 31st October 2026.",
+      lastDate: "The project proposal deadline has been extended to 15th December 2026.",
       buttons: [
         {
           text: "Detailed Call for Proposal",
@@ -1328,6 +1328,7 @@ export const siteContent = {
   // for slider page design
 
   sliderImages: [
+	  /*
     {
       url: require("../assets/slider/01.jpg"),
       title: "Two-Day Workshop on “Rasayan Mukt Jahar Mukt Tikau Kheti” at IIT Bhilai",
@@ -1366,6 +1367,31 @@ export const siteContent = {
     {
       url: require("../assets/slider/2.jpeg"),
       title: "Drone Didi Workshop at IIT Bhilai",
+    },
+	  */
+    {
+      url: require("../assets/slider/1_1226.png"),
+      title: "Canva Sponsorship Proposal NSPCL & IIT Bhilai Meraz 2026",
+    },
+    {
+      url: require("../assets/slider/2_1226.jpeg"),
+      title: "Misc",
+    },
+    {
+      url: require("../assets/slider/3_1226.jpeg"),
+      title: "Misc",
+    },
+    {
+      url: require("../assets/slider/4_1226.jpeg"),
+      title: "Misc",
+    },
+    {
+      url: require("../assets/slider/5_1226.JPG"),
+      title: "Misc",
+    },
+    {
+      url: require("../assets/slider/6_1226.jpeg"),
+      title: "Misc",
     },
   ],
 
