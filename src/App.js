@@ -30,6 +30,7 @@ import NotificationPopup from './components/NotificationPopup/NotificationPopup'
 import Eoi from './components/Eoi';
 import Training from './pages/Training';
 import MarketMainContainer from './components/MarketLiteracy/MarketMainContainer';
+import Forms from './pages/Forms';
 
 const App = () => {
 
@@ -67,6 +68,7 @@ const App = () => {
         <Route path='expression-of-intrest' element={<Eoi />} />
         <Route path="/blogs" element={<Blogs />} />
         <Route path="/market-place-literacy" element={<MarketMainContainer />} />
+	<Route path="/forms" element={<Forms />} />  
         {/* Dynamic Routes for each page based on pagesConfig */}
         {pagesConfig.map(({ path }, index) => (
           <Route

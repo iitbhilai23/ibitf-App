@@ -77,7 +77,7 @@ export const siteContent = {
       "Home",
       {
         label: "About Us",
-        submenu: ["About IBITF", "Organizational Structure", "Industries Partners", "Awarded Fellowship", "Tech Sectors"],
+        submenu: ["About IBITF", "Organizational Structure", "Industries Partners", "Awarded Fellowship", "Tech Sectors", "Forms"],
       },
       {
         label: "Programs & Initiatives",
@@ -279,6 +279,7 @@ export const siteContent = {
       { label: "Home", path: "/" },
       { label: "About us", path: "/about-ibitf" },
       { label: "Career", path: "/career" },
+      { label: "Staff Forms", path: "/forms" },
       { label: "Contact us", path: "/contact-us" }
     ],
 
@@ -1488,6 +1489,19 @@ export const siteContent = {
       "https://www.youtube.com/embed/uW1wla5z6vc?si=4SWs_TIRX32Vgv8G&amp;start=260&end=360&autoplay=1", // YouTube video URL
   },
   jobListings: [
+    {
+      title: "Advertisement for recruitment of various positions for Project on Smart Mapping for Smarter Revenue: GIS- Based Property Tax for Bhilai Municipal Corporation, Bhilai",
+      positions: "07",
+      qualifications: "Higher Secondary/ITI/Diploma/Graduate, B.E./B.Tech. or M.E./M.Tech/MS in Engineering/IT or M.Sc. in Computer Science, Information Technology or equivalent.",
+      experience: "As Per Advertisement Attached",
+      contractPeriod: "1 Year",
+      ageLimit: "Maximum Age 40 years",
+      location: "IBITF IIT Bhilai",
+      lastDate: "14th December 2026",
+      downloadLink: require("../assets/PDF/career/14Dec25008.pdf"),
+      applyLink: "https://tihiitbhilai.accubate.app/ext/form/25008/1/apply",
+      applyText: "Apply Now",
+    },
     {
       title: "Advertisement for recruitment for three(03) posts at IIT Bhilai Innovation and Technology Foundation (IBITF)",
       positions: "03",
